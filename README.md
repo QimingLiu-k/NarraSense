@@ -1,6 +1,5 @@
 # NarraSense: Character-Centric Film Understanding via Mamba-Based Tracking and Narrative Saliency Modeling
 
-[![IEEE Access](https://img.shields.io/badge/IEEE%20Access-2026-blue)](https://doi.org/10.1109/ACCESS.2026.0000000)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-green)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-orange)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
@@ -8,8 +7,7 @@
 Official implementation of the paper:
 
 > **NarraSense: Character-Centric Film Understanding via Mamba-Based Tracking and Narrative Saliency Modeling**  
-> Qi-Ming Liu, Fang-Rong Cao, Ying-Jie Li, Ruo-Lei Deng  
-> *IEEE Access*, 2026
+> Qi-Ming Liu, Fang-Rong Cao, Ying-Jie Li, Ruo-Lei Deng
 
 ## Overview
 
@@ -105,10 +103,7 @@ Pre-trained models will be released upon paper acceptance.
 @article{liu2026narrasense,
   title={NarraSense: Character-Centric Film Understanding via Mamba-Based Tracking and Narrative Saliency Modeling},
   author={Liu, Qi-Ming and Cao, Fang-Rong and Li, Ying-Jie and Deng, Ruo-Lei},
-  journal={IEEE Access},
-  year={2026},
-  publisher={IEEE},
-  doi={10.1109/ACCESS.2026.0000000}
+  year={2026}
 }
 ```
 
