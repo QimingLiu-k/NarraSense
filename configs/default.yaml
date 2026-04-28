@@ -1,0 +1,56 @@
+# NarraSense default configuration
+
+model:
+  backbone: swin_t          # swin_t | resnet50 | resnet101
+  pretrained: true
+  num_queries: 300
+  hidden_dim: 256
+  num_prototypes: 64        # QCE prototype count M
+  mamba_search_radius: 4    # MM-Tracker search radius r
+  wavelet: haar             # DWT wavelet type
+  num_gcn_layers: 2         # Entangled-clue GCN layers
+  centrality_mlp_hidden: 32 # Narrative centrality MLP hidden size
+
+loss:
+  alpha: 1.0    # MMLoss weight
+  beta: 0.5     # Scene boundary loss weight
+  gamma: 0.2    # NCC loss weight
+  lambda_cls: 2.0
+  lambda_box: 5.0
+  lambda_l1: 1.0
+  # MMLoss margin parameters
+  alpha_m: 0.15
+  beta_m: 0.3
+  gamma_m: 0.10
+  delta_m: 0.8
+  # NCC loss
+  ncc_base_margin: 0.5
+  lambda_embed: 0.5
+
+data:
+  root: data/movienet
+  train_split: splits/train.txt
+  val_split: splits/val.txt
+  test_split: splits/test.txt
+  img_size: [800, 1333]
+  augmentation:
+    horizontal_flip: true
+    color_jitter: true
+
+training:
+  epochs: 36
+  batch_size: 8
+  optimizer: adamw
+  lr: 2.0e-4
+  weight_decay: 1.0e-4
+  lr_scheduler: cosine
+  num_workers: 8
+  seed: 42
+  grad_clip: 1.0
+  save_interval: 5
+  eval_interval: 1
+
+inference:
+  patience: 30              # Frames before terminating a lost track
+  score_threshold: 0.3      # Detection confidence threshold
+  nms_threshold: 0.5
